@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инокс Про — Премиальные стеллажи из нержавейки</title>
+  <meta name="description" content="Инокс Про: премиальные стеллажи из нержавеющей стали AISI 304. Нагрузка до 250 кг на полку, быстрая сборка, гигиена, гарантия 5 лет.">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/main.js"></script>
+</head>
+<body>
+  <div class="nav">
+    <div class="container inner">
+      <div class="logo"><div class="dot"></div> Инокс Про</div>
+      <div class="menu">
+        <a href="#benefits">Преимущества</a>
+        <a href="#compare">Сравнение</a>
+        <a href="#catalog">Модели</a>
+        <a href="/admin" class="ghost">Админка</a>
+        <a class="btn" href="#contact">Рассчитать</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container grid hero-wrap">
+      <div>
+        <span class="pill">AISI 304 • премиальные стеллажи</span>
+        <h1>Стеллажи, которые переживут ваш бизнес</h1>
+        <p class="lead">На 30% дороже ширпотреба, потому что в 3 раза прочнее и чище. Нагрузка до 250 кг на полку, сборка 10 минут, гигиена уровня меднорм.</p>
+        <div class="badges">
+          <div class="badge">Срок службы до 15 лет</div>
+          <div class="badge">Гарантия 5 лет</div>
+          <div class="badge">Серийные и кастомные размеры</div>
+          <div class="badge">HACCP & СЭС friendly</div>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#contact">Получить расчёт</a>
+          <a class="btn ghost" href="#catalog">Посмотреть модели</a>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://placehold.co/1280x856/1a1f2b/9fe8de?text=Inox+Pro+Shelving" alt="Инокс Про — премиальные стеллажи">
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits" class="section">
+    <div class="container">
+      <h2>Почему это инструмент бизнеса, а не «дорогие полки»</h2>
+      <p class="lead">Снижаем издержки, ускоряем работу персонала и проходим проверки без квестов.</p>
+      <div class="cards" id="benefit-cards"></div>
+    </div>
+  </section>
+
+  <section id="compare" class="section">
+    <div class="container">
+      <h2>Сравнение: премиум нерж vs обычные</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Параметр</th><th>Инокс Про</th><th>Обычные</th></tr></thead>
+          <tbody id="compare-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="section">
+    <div class="container">
+      <h2>Модельный ряд</h2>
+      <p class="lead">Типовые размеры в наличии. Под заказ — любые габариты.</p>
+      <div class="catalog" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <section id="cases" class="section">
+    <div class="container">
+      <h2>Кейсы</h2>
+      <div class="case" id="cases-wrap"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Рассчитать проект</h2>
+      <p class="lead">Оставьте контакты — уточним 5 параметров и пришлём смету.</p>
+      <div class="contact">
+        <form id="lead-form">
+          <input name="name" placeholder="Имя" required>
+          <input name="phone" placeholder="Телефон" required>
+          <input name="email" placeholder="E-mail">
+          <select name="segment">
+            <option value="">Тип помещения</option>
+            <option>Ресторан/кухня</option>
+            <option>Склад</option>
+            <option>Медицина/аптека</option>
+            <option>Дом/гараж</option>
+          </select>
+          <textarea name="comment" rows="4" placeholder="Комментарий: размеры, нагрузки, сроки"></textarea>
+          <button class="btn" type="submit">Получить расчёт</button>
+          <div id="lead-status" class="disclaimer"></div>
+        </form>
+        <div class="panel">
+          <h3>Контакты</h3>
+          <p><strong>Телефон:</strong> +7 (000) 000-00-00</p>
+          <p><strong>WhatsApp:</strong> +7 (000) 000-00-00</p>
+          <p><strong>E-mail:</strong> sales@example.ru</p>
+          <p class="muted">Работаем по РФ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="container">© 2025 Инокс Про</div></footer>
+
+  <div class="float-cta">
+    <a class="fab" href="#contact">✉</a>
+    <a class="fab secondary" href="#catalog">≡</a>
+  </div>
+</body>
+</html>

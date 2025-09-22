@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Админка — Инокс Про</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/admin.js"></script>
+  <style>.wrap{max-width:1100px;margin:30px auto;padding:0 20px}</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Админка</h1>
+    <p class="muted">При первом запросе к API браузер спросит логин/пароль (Basic Auth). Используй ADMIN_USER и пароль из `.env`.</p>
+
+    <section class="section" style="padding-top:20px">
+      <h2>Заявки</h2>
+      <div id="leads"></div>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+      <h2>Каталог (SKU)</h2>
+      <form id="sku-form" class="panel" style="margin-bottom:16px">
+        <input name="title" placeholder="Название" required>
+        <input name="slug" placeholder="slug (латиница)">
+        <input name="category" placeholder="Категория">
+        <input name="price" type="number" placeholder="Цена, ₽" required>
+        <input name="image" placeholder="URL картинки (если без загрузки)">
+        <textarea name="specs" placeholder="Спеки: 5 полок • AISI 304 • до 250 кг/полка"></textarea>
+        <textarea name="description" placeholder="Описание"></textarea>
+        <div style="display:flex;gap:10px;align-items:center">
+          <input type="file" id="imgfile" accept="image/*">
+          <button class="btn ghost" type="button" id="upload-btn">Загрузить фото</button>
+          <span class="muted" id="upload-status"></span>
+        </div>
+        <label class="muted"><input type="checkbox" name="active" checked> Активен</label>
+        <button class="btn" type="submit">Добавить SKU</button>
+      </form>
+      <div id="skus"></div>
+    </section>
+  </div>
+</body>
+</html>
