@@ -1,121 +1,197 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Инокс Про — Премиальные стеллажи из нержавейки</title>
-  <meta name="description" content="Инокс Про: премиальные стеллажи из нержавеющей стали AISI 304. Нагрузка до 250 кг на полку, быстрая сборка, гигиена, гарантия 5 лет.">
-  <link rel="stylesheet" href="/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Инокс Про — премиальные стеллажи AISI 304</title>
+  <meta name="description" content="Стеллажи AISI 304: до 250 кг/полка, гарантия 5 лет, гигиена уровня медучреждений. Серийные и кастомные размеры." />
+  <link rel="stylesheet" href="/styles.css" />
   <script defer src="/main.js"></script>
 </head>
 <body>
-  <div class="nav">
-    <div class="container inner">
-      <div class="logo"><div class="dot"></div> Инокс Про</div>
-      <div class="menu">
-        <a href="#benefits">Преимущества</a>
-        <a href="#compare">Сравнение</a>
-        <a href="#catalog">Модели</a>
-        <a href="/admin" class="ghost">Админка</a>
-        <a class="btn" href="#contact">Рассчитать</a>
+  <!-- ШАПКА -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Инокс Про">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Инокс Про</span>
+      </a>
+
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="nav-btn" href="#features">Преимущества</a>
+        <a class="nav-btn" href="#compare">Сравнение</a>
+        <a class="nav-btn" href="#models">Модели</a>
+        <a class="nav-btn cta" href="#calc">Рассчитать</a>
+        <!-- /admin не светим в меню -->
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-txt">
+      <div class="eyebrow">AISI 304 • премиальные стеллажи</div>
+      <h1>Стеллажи, которые переживут ваш&nbsp;бизнес</h1>
+      <p class="lead">
+        На 30% дороже ширпотреба, потому что в 3 раза прочнее и чище. Нагрузка до 250&nbsp;кг на полку, сборка 10&nbsp;минут, гигиена уровня медучреждений.
+      </p>
+
+      <ul class="bullets">
+        <li>Срок службы до 15 лет</li>
+        <li>Гарантия 5 лет</li>
+        <li>Серийные и кастомные размеры</li>
+        <li>HACCP &amp; C3C friendly</li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn primary" href="#calc">Получить расчёт</a>
+        <a class="btn ghost" href="#models">Посмотреть модели</a>
       </div>
     </div>
-  </div>
 
-  <section class="hero">
-    <div class="container grid hero-wrap">
-      <div>
-        <span class="pill">AISI 304 • премиальные стеллажи</span>
-        <h1>Стеллажи, которые переживут ваш бизнес</h1>
-        <p class="lead">На 30% дороже ширпотреба, потому что в 3 раза прочнее и чище. Нагрузка до 250 кг на полку, сборка 10 минут, гигиена уровня меднорм.</p>
-        <div class="badges">
-          <div class="badge">Срок службы до 15 лет</div>
-          <div class="badge">Гарантия 5 лет</div>
-          <div class="badge">Серийные и кастомные размеры</div>
-          <div class="badge">HACCP & СЭС friendly</div>
-        </div>
-        <div class="cta">
-          <a class="btn" href="#contact">Получить расчёт</a>
-          <a class="btn ghost" href="#catalog">Посмотреть модели</a>
-        </div>
-      </div>
-      <div class="media">
-        <img src="https://placehold.co/1280x856/1a1f2b/9fe8de?text=Inox+Pro+Shelving" alt="Инокс Про — премиальные стеллажи">
-      </div>
+    <div class="hero-art" role="img" aria-label="Инокс Про — премиальные стеллажи"></div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="section" id="features">
+    <h2>Почему это инструмент бизнеса, а не «дорогие полки»</h2>
+    <div class="grid cards-3">
+      <article class="card">
+        <h3>Долговечность</h3>
+        <p>Срок службы до 15 лет. Стабильная геометрия без «повело» и коррозии.</p>
+      </article>
+      <article class="card">
+        <h3>Прочность</h3>
+        <p>До 250 кг на полку. Усиленные стойки и узлы. Никакой «фольги».</p>
+      </article>
+      <article class="card">
+        <h3>Гигиена</h3>
+        <p>Гладкие поверхности, лёгкая мойка. Соответствие общепиту и медицине.</p>
+      </article>
     </div>
   </section>
 
-  <section id="benefits" class="section">
-    <div class="container">
-      <h2>Почему это инструмент бизнеса, а не «дорогие полки»</h2>
-      <p class="lead">Снижаем издержки, ускоряем работу персонала и проходим проверки без квестов.</p>
-      <div class="cards" id="benefit-cards"></div>
+  <!-- СРАВНЕНИЕ -->
+  <section class="section" id="compare">
+    <h2>Экономика владения: дёшево ≠ выгодно</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr><th></th><th>Инокс Про (AISI 304)</th><th>Обычные стеллажи</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ресурс</td><td>10–15 лет</td><td>2–5 лет</td></tr>
+          <tr><td>Нагрузка на полку</td><td>до 250 кг</td><td>80–120 кг</td></tr>
+          <tr><td>Гигиена</td><td>Мед/общепит</td><td>Спорная</td></tr>
+          <tr><td>Сервис</td><td>5 лет гарантии</td><td>1 год (обычно)</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section id="compare" class="section">
-    <div class="container">
-      <h2>Сравнение: премиум нерж vs обычные</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Параметр</th><th>Инокс Про</th><th>Обычные</th></tr></thead>
-          <tbody id="compare-body"></tbody>
-        </table>
-      </div>
+  <!-- МОДЕЛЬНЫЙ РЯД -->
+  <section class="section" id="models">
+    <h2>Модельный ряд</h2>
+    <div id="sku-grid" class="grid cards-4">
+      <!-- main.js подставит карточки из /api/skus -->
     </div>
+    <div id="sku-empty" class="muted" style="display:none">Каталог временно пуст.</div>
   </section>
 
-  <section id="catalog" class="section">
-    <div class="container">
-      <h2>Модельный ряд</h2>
-      <p class="lead">Типовые размеры в наличии. Под заказ — любые габариты.</p>
-      <div class="catalog" id="catalog-grid"></div>
-    </div>
+  <!-- ФОРМА РАСЧЁТА -->
+  <section class="section" id="calc">
+    <h2>Получить расчёт</h2>
+    <form id="lead-form" class="lead-form" autocomplete="on">
+      <input name="name" placeholder="Имя" required />
+      <input name="phone" placeholder="Телефон" inputmode="tel" required />
+      <input name="email" placeholder="Email" type="email" />
+      <select name="segment">
+        <option value="">Сегмент (необязательно)</option>
+        <option>Общепит</option>
+        <option>Медучреждение</option>
+        <option>Производство</option>
+        <option>Склад</option>
+      </select>
+      <textarea name="comment" rows="3" placeholder="Комментарий (габариты, задачи и т. п.)"></textarea>
+      <button class="btn primary" type="submit">Отправить</button>
+      <span class="muted" id="lead-status"></span>
+    </form>
   </section>
 
-  <section id="cases" class="section">
-    <div class="container">
-      <h2>Кейсы</h2>
-      <div class="case" id="cases-wrap"></div>
-    </div>
-  </section>
+  <footer class="site-footer">
+    <div>© Инокс Про</div>
+    <div class="muted">AISI 304 • премиальные стеллажи</div>
+  </footer>
+<script>
+(function(){
+  // Если уже добавляли — не плодим дубликаты
+  if (document.getElementById('glow-layer')) return;
 
-  <section id="contact" class="section">
-    <div class="container">
-      <h2>Рассчитать проект</h2>
-      <p class="lead">Оставьте контакты — уточним 5 параметров и пришлём смету.</p>
-      <div class="contact">
-        <form id="lead-form">
-          <input name="name" placeholder="Имя" required>
-          <input name="phone" placeholder="Телефон" required>
-          <input name="email" placeholder="E-mail">
-          <select name="segment">
-            <option value="">Тип помещения</option>
-            <option>Ресторан/кухня</option>
-            <option>Склад</option>
-            <option>Медицина/аптека</option>
-            <option>Дом/гараж</option>
-          </select>
-          <textarea name="comment" rows="4" placeholder="Комментарий: размеры, нагрузки, сроки"></textarea>
-          <button class="btn" type="submit">Получить расчёт</button>
-          <div id="lead-status" class="disclaimer"></div>
-        </form>
-        <div class="panel">
-          <h3>Контакты</h3>
-          <p><strong>Телефон:</strong> +7 (000) 000-00-00</p>
-          <p><strong>WhatsApp:</strong> +7 (000) 000-00-00</p>
-          <p><strong>E-mail:</strong> sales@example.ru</p>
-          <p class="muted">Работаем по РФ.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  // Слой и «капли»
+  const layer = document.createElement('div');
+  layer.id = 'glow-layer';
+  const b1 = document.createElement('div'); b1.className = 'blob b1';
+  const b2 = document.createElement('div'); b2.className = 'blob b2';
+  const vg = document.createElement('div'); vg.className = 'vignette';
+  layer.append(b1, b2, vg);
+  document.body.appendChild(layer);
 
-  <footer><div class="container">© 2025 Инокс Про</div></footer>
+  // Стартовые позиции
+  let W = window.innerWidth, H = window.innerHeight;
+  let p1 = { x: W*0.12, y: H*0.10, s: 1.05 };
+  let p2 = { x: W*0.58, y: H*0.18, s: 1.00 };
 
-  <div class="float-cta">
-    <a class="fab" href="#contact">✉</a>
-    <a class="fab secondary" href="#catalog">≡</a>
-  </div>
+  const set = (el, p) => el.style.transform = `translate(${p.x}px, ${p.y}px) scale(${p.s})`;
+  set(b1, p1); set(b2, p2);
+
+  // «Дыхание»: мягкая органика без таймеров — через RAF
+  let t = 0;
+  function tick(){
+    t += 0.016; // ~60fps
+    // медленные волны с разными частотами
+    p1.s = 1.05 + 0.06 * Math.sin(t * 0.60 + 1.3);
+    p2.s = 1.00 + 0.08 * Math.sin(t * 0.47 + 0.2);
+
+    // микро-дрифт, чтобы не было математической стерильности
+    p1.x += Math.sin(t*0.12) * 0.08; p1.y += Math.cos(t*0.10) * 0.08;
+    p2.x += Math.cos(t*0.09) * 0.06;  p2.y += Math.sin(t*0.11) * 0.06;
+
+    set(b1, p1); set(b2, p2);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+
+  // Курсор: свечение не «гонится», а ЧУТЬ уходит и бледнеет
+  window.addEventListener('mousemove', (e)=>{
+    const cx1 = p1.x + (b1.offsetWidth  || W*0.7)/2;
+    const cy1 = p1.y + (b1.offsetHeight || H*0.7)/2;
+    const dx = cx1 - e.clientX, dy = cy1 - e.clientY;
+    const dist = Math.hypot(dx, dy) + 0.001;
+
+    // сила отталкивания убывает с расстоянием, без фанатизма
+    const force = Math.min(60, 800 / dist);
+    p1.x += (dx / dist) * force * 0.25;
+    p1.y += (dy / dist) * force * 0.25;
+    p2.x += (dx / dist) * force * 0.15;
+    p2.y += (dy / dist) * force * 0.15;
+
+    // немножко «растворяемся» при близком движении
+    b1.style.opacity = 0.36;
+    b2.style.opacity = 0.28;
+    clearTimeout(layer._fadeTimer);
+    layer._fadeTimer = setTimeout(()=>{ b1.style.opacity = 0.45; b2.style.opacity = 0.35; }, 500);
+  });
+
+  // Пересчёт при ресайзе
+  window.addEventListener('resize', ()=>{
+    W = window.innerWidth; H = window.innerHeight;
+  });
+})();
+</script>
 </body>
 </html>
+

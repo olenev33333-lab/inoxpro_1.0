@@ -11,14 +11,28 @@
 <body>
   <div class="wrap">
     <h1>Админка</h1>
-    <p class="muted">При первом запросе к API браузер спросит логин/пароль (Basic Auth). Используй ADMIN_USER и пароль из `.env`.</p>
 
-    <section class="section" style="padding-top:20px">
+    <!-- Вход -->
+    <section id="login-box" class="section" style="padding-top:20px; display:none">
+      <div class="panel">
+        <h2>Вход</h2>
+        <form id="login-form" style="display:grid;gap:12px;max-width:420px">
+          <input name="username" placeholder="Логин" required>
+          <input name="password" type="password" placeholder="Пароль" required>
+          <button class="btn" type="submit">Войти</button>
+          <div class="muted" id="login-status"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Заявки -->
+    <section id="leads-box" class="section" style="padding-top:20px; display:none">
       <h2>Заявки</h2>
       <div id="leads"></div>
     </section>
 
-    <section class="section" style="padding-top:20px">
+    <!-- Каталог -->
+    <section id="skus-box" class="section" style="padding-top:20px; display:none">
       <h2>Каталог (SKU)</h2>
       <form id="sku-form" class="panel" style="margin-bottom:16px">
         <input name="title" placeholder="Название" required>
